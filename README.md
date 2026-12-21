@@ -10,11 +10,48 @@
 [![GitHub](https://img.shields.io/badge/GitHub-goszc-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/goszc)
 ![Localização](https://img.shields.io/badge/São_Paulo-Brasil-009c3b?style=for-the-badge&logo=googlemaps&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=rust,kotlin,cs,python,android,linux,windows,git" alt="Rust, Kotlin, C#, Python, Android, Linux, Windows e Git" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,kotlin,cs,python,android,linux,windows,git&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,kotlin,cs,python,android,linux,windows,git&theme=light" />
+  <img src="https://skillicons.dev/icons?i=rust,kotlin,cs,python,android,linux,windows,git&theme=light" alt="Rust, Kotlin, C#, Python, Android, Linux, Windows e Git" />
+</picture>
 
 Construo ferramentas nativas, integrações e experimentos com foco em **desempenho real** — de Windows Internals e drivers gráficos Intel Arc a jogos e sistemas multiagentes.
 
 </div>
+
+---
+
+## 📊 Estatísticas
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=goszc&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=goszc&show_icons=true&theme=default&hide_border=true&include_all_commits=true" />
+    <img alt="Estatísticas do GitHub de goszc" src="https://github-stats-extended.vercel.app/api?username=goszc&show_icons=true&theme=default&hide_border=true&include_all_commits=true" height="165" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=goszc&layout=compact&langs_count=6&theme=github_dark&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=goszc&layout=compact&langs_count=6&theme=default&hide_border=true" />
+    <img alt="Linguagens mais usadas por goszc" src="https://github-stats-extended.vercel.app/api/top-langs/?username=goszc&layout=compact&langs_count=6&theme=default&hide_border=true" height="165" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=goszc&theme=github-dark-blue&hide_border=true&locale=pt_BR" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=goszc&theme=github-light&hide_border=true&locale=pt_BR" />
+    <img alt="Sequência de contribuições de goszc" src="https://streak-stats.demolab.com?user=goszc&theme=github-light&hide_border=true&locale=pt_BR" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=goszc&theme=github-dark&hide_border=true&days=31&custom_title=Atividade%20recente" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=goszc&theme=github-light&hide_border=true&days=31&custom_title=Atividade%20recente" />
+    <img alt="Gráfico de atividade de goszc nos últimos 31 dias" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=goszc&theme=github-light&hide_border=true&days=31&custom_title=Atividade%20recente" />
+  </picture>
+</p>
 
 ---
 
