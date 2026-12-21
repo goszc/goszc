@@ -11,9 +11,9 @@
 ![Localização](https://img.shields.io/badge/São_Paulo-Brasil-009c3b?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,kotlin,cs,python,android,linux,windows,git&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,kotlin,cs,python,android,linux,windows,git&theme=light" />
-  <img src="https://skillicons.dev/icons?i=rust,kotlin,cs,python,android,linux,windows,git&theme=light" alt="Rust, Kotlin, C#, Python, Android, Linux, Windows e Git" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,kotlin,cs,python,androidstudio,linux,windows,git&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,kotlin,cs,python,androidstudio,linux,windows,git&theme=light" />
+  <img src="https://skillicons.dev/icons?i=rust,kotlin,cs,python,androidstudio,linux,windows,git&theme=light" alt="Rust, Kotlin, C#, Python, Android, Linux, Windows e Git" />
 </picture>
 
 Construo ferramentas nativas, integrações e experimentos com foco em **desempenho real** — de Windows Internals e drivers gráficos Intel Arc a jogos e sistemas multiagentes.
